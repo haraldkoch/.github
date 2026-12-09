@@ -81,7 +81,7 @@ checksum = "sha256:beb83702da2b17cef03a9b714ece776ccdc4cc424c21d6403e4f5d12d9a74
 url = "https://nodejs.org/dist/v26.14.0/node-v26.14.0-darwin-x64.tar.gz"
 
 [[tools."npm:renovate"]]
-version = "45.15.3"
+version = "45.16.0"
 backend = "npm:renovate"
 
 [tools."npm:renovate".options]
